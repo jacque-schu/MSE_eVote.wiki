@@ -1,1 +1,1 @@
-Welcome to the MSE_eVote wiki!
+Miro Board für Übung 3: https://miro.com/welcomeonboard/UVpJaWtVUUhUeWJxSDNpekhBQXc0ZFFjaHJ6OW9uV2RLSHVWOWRIMjZhMnZyTkQwaWR0RytKalc0WmxSekk3dFZoR1dWMHhNbFdEYks4YUJJcUJ1aGpFaml0ZGpyQm1JVFJ0ajEwTHkzaVVqcWNjSkNCL3pEaDVYRmxBUHE3Q1B3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=6807374594
