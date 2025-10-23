@@ -83,10 +83,13 @@ name: python-app.yml (Code)
 ## 4.2 Wichtige Hinweise zur Einrichtung (z.B. Runner/Actions, Trigger)
 Für die Einrichtung einer GitHub Actions CI/CD-Pipeline sind einige Kernaspekte zu beachten:
 
-### Runner: Ein Runner ist die virtuelle Maschine, auf der die Jobs aus deinem Workflow ausgeführt werden. GitHub stellt dir standardmäßig Linux-, Windows- und macOS-Runner kostenfrei zur Verfügung, sodass keine eigene Hardware benötigt wird. Optional können auch eigene (self-hosted) Runner in deiner Infrastruktur installiert werden – dies ist aber für Standardanwendungen meist nicht nötig.
+### Runner 
+Ein Runner ist die virtuelle Maschine, auf der die Jobs aus deinem Workflow ausgeführt werden. GitHub stellt dir standardmäßig Linux-, Windows- und macOS-Runner kostenfrei zur Verfügung, sodass keine eigene Hardware benötigt wird. Optional können auch eigene (self-hosted) Runner in deiner Infrastruktur installiert werden – dies ist aber für Standardanwendungen meist nicht nötig.
 
-### Actions: Actions sind wiederverwendbare, vorgefertigte Bausteine für einzelne Schritte eines Workflows (z. B. Checkout, Python-Setup, Tests). Viele nützliche Actions sind direkt im Marketplace verfügbar. Im Workflow werden die Actions einfach durch kurze YAML-Befehle eingebunden. So lassen sich häufige Aufgaben wie das Auschecken des Repos, das Einrichten von Programmiersprachen oder Sicherheitschecks schnell automatisieren.
+### Actions 
+Actions sind wiederverwendbare, vorgefertigte Bausteine für einzelne Schritte eines Workflows (z. B. Checkout, Python-Setup, Tests). Viele nützliche Actions sind direkt im Marketplace verfügbar. Im Workflow werden die Actions einfach durch kurze YAML-Befehle eingebunden. So lassen sich häufige Aufgaben wie das Auschecken des Repos, das Einrichten von Programmiersprachen oder Sicherheitschecks schnell automatisieren.
 
-### Trigger: Die Pipeline („Workflow“) wird durch definierte Trigger aktiviert – zum Beispiel bei jedem Commit (push) oder Pull Request (pull_request) auf bestimmte Branches (wie main oder develop). Diese Einstellungen werden im Workflow-YAML über das Feld on: festgelegt und ermöglichen eine flexible, gezielte Automatisierung deiner Build- und Testprozesse.
+### Trigger 
+Die Pipeline („Workflow“) wird durch definierte Trigger aktiviert – zum Beispiel bei jedem Commit (push) oder Pull Request (pull_request) auf bestimmte Branches (wie main oder develop). Diese Einstellungen werden im Workflow-YAML über das Feld on: festgelegt und ermöglichen eine flexible, gezielte Automatisierung deiner Build- und Testprozesse.
 
 Ein korrekt eingerichteter Workflow sorgt dafür, dass sich die Automatisierung nahtlos in den Entwicklungsprozess integriert, stets auf gesicherten GitHub-Servern ausgeführt wird und jeder Fehler oder Erfolg transparent im Bereich „Actions“ des Repositories nachverfolgt werden kann.
