@@ -34,28 +34,28 @@ Technisch basiert Continous Integration auf einem automatisierten Prozess, der b
 * Code Coverage: Es wird gemessen, welcher Anteil des Codes von Tests erfasst ist.
 * Erstellung von Berichten: Zeigt Entwicklern, wo Fehler oder Qualitätsprobleme liegen
 
-## 2. Continuous Deployment/Delivery im Detail
+## 3. Continuous Deployment/Delivery im Detail
 Continuous Delivery (CD) und Continuous Deployment (CDp) sind zentrale Praktiken im DevOps-Kontext, die den Prozess der Softwarebereitstellung automatisieren und beschleunigen. Sie zielen darauf ab, Codeänderungen effizient, sicher und kontinuierlich in produktionsreife Zustände zu überführen.​
 
-## 2.1 Unterschied zwischen Delivery und Deployment
+## 3.1 Unterschied zwischen Delivery und Deployment
 Continuous Delivery beschreibt die Phase, in der Softwareänderungen nach jedem erfolgreichen Build und Test automatisch in eine Staging-Umgebung (z. B. Testserver) übertragen werden. Diese Versionen sind stets bereit für die Produktion, werden jedoch erst nach manueller Freigabe veröffentlicht.
 
 Continuous Deployment hingegen geht einen Schritt weiter: Jede Änderung, die alle automatisierten Tests besteht, wird ohne manuelle Eingriffe direkt in die Produktionsumgebung ausgerollt. 
 Der entscheidende Unterschied liegt somit im Grad der Automatisierung – Delivery erfordert menschliche Freigabe, Deployment ist vollständig automatisiert.​
 
-## 2.2 Ablauf der automatisierten Auslieferung
+## 3.2 Ablauf der automatisierten Auslieferung
 Der typische Ablauf innerhalb einer CI/CD-Pipeline beginnt mit der Continuous Integration (CI), die Codeänderungen automatisch baut und testet. Anschließend übernimmt Continuous Delivery, welche die getesteten Builds in eine stagingfähige Umgebung überführt. Dort werden weitere Tests (z. B. Integration, UI, Last) durchgeführt. Beim Continuous Deployment folgt unmittelbar der automatische Rollout in Produktion, sobald alle Prüfungen bestanden sind. Tools wie Jenkins, GitHub Actions oder GitLab CI orchestrieren diesen Prozess durch definierte Pipelines.​
 
-## 2.3 Nutzen der Automatisierung
+## 3.3 Nutzen der Automatisierung
 Automatisierte Auslieferung bietet mehrere Vorteile. Sie reduziert das Risiko menschlicher Fehler und steigert die Bereitstellungsgeschwindigkeit erheblich. Da Änderungen in kleineren, häufigeren Schritten ausgeliefert werden, sind Fehler leichter zu erkennen und zu beheben. Organisationen profitieren zudem von einer schnelleren Feedbackschleife – Benutzerreaktionen auf neue Funktionen können zeitnah analysiert und in weitere Optimierungen überführt werden. Schließlich führt die kontinuierliche Bereitstellung zu höherer Softwarequalität, geringeren Ausfallzeiten und einer deutlich verbesserten Zusammenarbeit zwischen Entwicklungs- und Betriebsteams.​
 
-## 3. Automatisierte Tests in der CI/CD-Pipeline
+## 4. Automatisierte Tests in der CI/CD-Pipeline
 
-## 3.1 Welche Rolle spielen Tests?
+## 4.1 Welche Rolle spielen Tests?
 Automatisierte Tests prüfen, ob der neue Code funktioniert und keine bestehenden Funktionen beeinträchtigt. Sie tragen also zur Qualitätssicherung und Effizienzsteigerung in der Softwareentwicklung bei.
 Die Tests werden bei jedem Commit-Vorgang oder Push-/Pull-Vorgang ausgeführt und ermöglichen so eine frühzeitige Fehlererkennung.
 
-## 3.2 Welche Arten von Tests können integriert werden?
+## 4.2 Welche Arten von Tests können integriert werden?
 In einer CI/CD-Pipeline werden in der Regel verschiedene automatisierte Tests eingesetzt, um die Qualität, Stabilität und Sicherheit der Software sicherzustellen.
 Beispiele von Testarten, die integriert werden:
 
@@ -71,16 +71,16 @@ Beispiele von Testarten, die integriert werden:
 * Sicherheits-Tests: Sie identifizieren Schwachstellen wie SQL-Injections, XSS oder unsichere Authentifizierungsmechanismen. Sie sind besonders wichtig vor dem Deployment.
 * Performance-Tests: Sie messen Antwortzeiten, Durchsatz und Systemverhalten unter Last. Sie helfen, Skalierbarkeit und Stabilität zu bewerten.
 
-## 4. Kurze praktische Umsetzung im Git-Repository
+## 5. Kurze praktische Umsetzung im Git-Repository
 GitHub Actions ist eine Plattform für kontinuierliche Integration und kontinuierliche Auslieferung (CI/CD), mit der sich Build-, Test- und Deployment-Prozesse im Repository automatisieren lassen. Workflows können so eingerichtet werden, dass sie bei jedem Commit, Pull Request oder anderen Repository-Ereignissen automatisch starten und Aufgaben wie das Bauen und Testen von Code ausführen. Die Ausführung erfolgt auf virtuellen Linux-, Windows- oder macOS-Servern von GitHub, wodurch keine eigene Infrastruktur notwendig ist.
 
-## 4.1 Wie sieht eine minimalistische Pipeline-Konfiguration aus 
+## 5.1 Wie sieht eine minimalistische Pipeline-Konfiguration aus 
 Im Verzeichnis .github/workflows des Repositorys wird eine YAML Datei angelegt. 
 Dieser GitHub Actions Workflow automatisiert das Bauen, Testen und Linting (Codeprüfung) einer Python-Anwendung. Er wird ausgeführt, wenn auf dem Main-Branch gepusht oder ein Pull-Request erstellt wird.
 
 name: python-app.yml (Code)
 
-## 4.2 Wichtige Hinweise zur Einrichtung (z.B. Runner/Actions, Trigger)
+## 5.2 Wichtige Hinweise zur Einrichtung (z.B. Runner/Actions, Trigger)
 Für die Einrichtung einer GitHub Actions CI/CD-Pipeline sind einige Kernaspekte zu beachten:
 
 ### Runner 
