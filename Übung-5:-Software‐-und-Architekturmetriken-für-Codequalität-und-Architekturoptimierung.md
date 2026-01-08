@@ -79,7 +79,7 @@ So wird der Laufzeitfehler sauber vermieden.
 
 **Erklärung**: SonarQube liefert im unteren Bereich eine verständliche Erklärung, warum diese Änderung notwendig ist und wie sie funktioniert. Dadurch wird der Code robuster und weniger fehleranfällig. 
 
-### Fazit 
+**Fazit **
 Der gezeigte SonarQube-Vorschlag ist absolut sinnvoll: 
 1. Er entspricht den Best Practices für Python und andere Programmiersprachen. 
 2.  Das Problem wird korrekt erkannt und die Lösung ist direkt anwendbar. 
