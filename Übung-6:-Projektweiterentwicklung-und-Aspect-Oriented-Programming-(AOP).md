@@ -57,3 +57,22 @@ durch manuelle Code-Reviews sichern die Qualität.
 Unser Learning: LLMs sind starke Werkzeuge zur Beschleunigung von 
 Analyse und Prototyping, ersetzen aber noch keine tiefen Python-Kenntnisse 
 und eine kritische Prüfung im Kontext des eigenen DDD-Modells. 
+
+# Umsetzung AOP in unserem Projekt
+
+## auth_aspect.py
+<img width="913" height="357" alt="image" src="https://github.com/user-attachments/assets/f19a6605-0d77-4987-b7da-8342895a58bf" />
+
+## registrierungs_service.py
+<img width="880" height="437" alt="image" src="https://github.com/user-attachments/assets/54204e9e-5c3a-460a-bf2c-25f061e9c305" />
+
+## test_registrierungs_service.py
+<img width="662" height="393" alt="image" src="https://github.com/user-attachments/assets/334a6e1a-3a95-4411-a72a-9bbe64ac71e2" />
+
+## buerger_endpoint.py
+<img width="650" height="587" alt="image" src="https://github.com/user-attachments/assets/9acd0dac-7a8e-4ed2-8f7f-8e847821c341" />
+
+
+
+
+
